@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulador de Expressões Regulares</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-shell">
+    <div class="app-header">
+      <div class="logo-dot">R</div>
+      <div class="header-titles">
+        <div class="header-title">Simulador de Expressões Regulares</div>
+        <div class="header-subtitle">HTML + CSS + JavaScript</div>
+      </div>
+    </div>
+
+    <div class="app-body">
+
+      <!-- Entrada da ER -->
+      <div class="card">
+        <div class="card-header">
+          <span class="card-title">Expressão Regular</span>
+        </div>
+
+        <div class="field-group">
+          <div class="field-label-line">
+            <label class="field-label">ER</label>
+          </div>
+          <input type="text" id="regex" placeholder="Ex: a(b|c)*1">
+        </div>
+
+        <div class="field-group">
+          <div class="field-label-line">
+            <label class="field-label">Flags</label>
+            <span class="field-hint">Ex: gi, gm, i</span>
+          </div>
+          <input type="text" id="flags" class="flags-input" placeholder="gim">
+        </div>
+
+        <button id="testar" class="btn-primary">Testar</button>
+      </div>
+
+      <!-- Texto de teste -->
+      <div class="card">
+        <div class="card-header">
+          <span class="card-title">Texto de Entrada</span>
+        </div>
+
+        <textarea id="texto" placeholder="Digite o texto para testar a expressão regular..."></textarea>
+      </div>
+
+    </div>
+
+    <div class="result-card">
+      <div class="card-header">
+        <span class="card-title">Resultado</span>
+      </div>
+
+      <div id="resultado" class="resultado"></div>
+      <div id="realcado" class="realcado"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
